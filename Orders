@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ferenc — Home</title>
+  <!-- favicon: cseréld le a /favicon.ico fájlra -->
+  <link rel="icon" href="/favicon.ico" />
+  <style>
+    body { font-family: Arial, sans-serif; padding: 40px; max-width: 900px; margin: auto; }
+    header { display:flex; align-items:center; gap:16px; }
+    .logo { width:48px; height:48px; border-radius:8px; background:#f0f0f0; display:inline-flex; align-items:center; justify-content:center; font-weight:bold; }
+    h1 { margin:0; }
+    .note { color:#666; margin-top:8px; }
+    .tasks { margin-top:24px; }
+    .task { padding:12px; border:1px solid #eee; margin-bottom:8px; border-radius:6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">FN</div>
+    <div>
+      <h1>Ferenc — Home</h1>
+      <div class="note">Személyes dashboard / napi jegyzetek</div>
+    </div>
+  </header>
+
+  <section class="tasks">
+    <h2>Mai feladatok</h2>
+    <div class="task"><strong>09:00–10:30</strong> — Market analysis</div>
+    <div class="task"><strong>11:00–12:00</strong> — Demo trade review</div>
+    <div class="task"><strong>14:00–15:00</strong> — Strategy journal</div>
+  </section>
+</body>
+</html>
